@@ -1,0 +1,8 @@
+@reference "tailwindcss";
+.animatedPrice-container{
+    @apply mt-2 h-6 overflow-hidden relative;
+
+    .animatedPrice{
+        @apply flex flex-row gap-2;
+    }
+}

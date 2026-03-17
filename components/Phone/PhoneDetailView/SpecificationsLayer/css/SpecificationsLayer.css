@@ -1,0 +1,16 @@
+@reference "tailwindcss";
+.specificationsLayer-container {
+  @apply mt-20;
+}
+.specificationsLayer-container .title {
+  @apply text-xl mb-8 uppercase;
+}
+.specificationsLayer-container .specsCols {
+  @apply grid grid-cols-[150px_1fr] md:grid-cols-[250px_1fr] border-b py-4 gap-4;
+}
+.specificationsLayer-container .specsCols .tag {
+  @apply font-medium uppercase text-xs md:text-xs;
+}
+.specificationsLayer-container .specsCols .content {
+  @apply text-xs md:text-xs;
+}/*# sourceMappingURL=SpecificationsLayer.css.map */

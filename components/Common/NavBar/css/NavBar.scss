@@ -1,0 +1,40 @@
+@reference "tailwindcss";
+
+.nav-container {
+    @apply py-[20px] md:py-[20px];
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    // padding-top: 1.25rem;
+    // padding-bottom: 1.25rem;
+    // @apply md:pt-10;
+
+    .nav-logo-brand {
+        position: relative;
+        height: 40px;
+        width: 80px;
+    }
+
+    .nav-cart-container {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.5rem;
+
+        .nav-cart-logo {
+            position: relative;
+            height: 20px;
+            width: 20px;
+        }
+
+        .nav-cart-quantity {
+            font-size: 1.25rem;
+            line-height: 1.75rem;
+        }
+    }
+}

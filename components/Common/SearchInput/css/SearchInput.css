@@ -1,0 +1,26 @@
+@reference "tailwindcss";
+.searchInput-container {
+  @apply relative w-full;
+}
+.searchInput-container .searchInput-button {
+  @apply absolute right-0 top-1/2 -translate-y-1/2 text-xl hover:scale-120;
+}
+.searchInput-container .searchInput-input {
+  width: 100%;
+  border-bottom: 1px solid #a3a3a3;
+  background-color: transparent;
+  padding-top: 1rem;
+  padding-bottom: 0.25rem;
+  padding-right: 2rem;
+  padding-left: 0;
+  font-size: 0.875rem;
+  outline: none;
+}
+.searchInput-container .searchInput-input::-moz-placeholder {
+  color: var(--text-color-placeholder);
+  font-weight: 200;
+}
+.searchInput-container .searchInput-input::placeholder {
+  color: var(--text-color-placeholder);
+  font-weight: 200;
+}/*# sourceMappingURL=SearchInput.css.map */

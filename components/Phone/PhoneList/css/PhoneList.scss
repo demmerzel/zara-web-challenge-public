@@ -1,0 +1,14 @@
+@reference "tailwindcss";
+
+.filters-container {
+    background-color: var(--background-color);
+    @apply sticky top-[80px] z-50 md:pt-[35px];
+}
+
+.phoneList-container {
+    @apply pb-5;
+
+    .grid {
+        @apply relative grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 mt-[30px] md:mt-[44px];
+    }
+}

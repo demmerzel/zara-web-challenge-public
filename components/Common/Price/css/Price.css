@@ -1,0 +1,4 @@
+@reference "tailwindcss";
+.price-container {
+  @apply flex flex-row gap-1;
+}/*# sourceMappingURL=Price.css.map */

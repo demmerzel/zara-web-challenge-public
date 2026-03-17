@@ -1,0 +1,10 @@
+@reference "tailwindcss";
+.similarProductsLayer-container {
+  @apply mt-20 w-full max-w-full;
+}
+.similarProductsLayer-container .title {
+  @apply mb-8 text-xl uppercase;
+}
+.similarProductsLayer-container .dragScroll {
+  @apply flex w-full max-w-full overflow-x-scroll pb-[20px];
+}/*# sourceMappingURL=SimilarProductsLayer.css.map */

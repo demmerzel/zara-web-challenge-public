@@ -1,0 +1,17 @@
+@reference "tailwindcss";
+.storageOptionsLayer-container .title {
+  @apply uppercase text-xs md:text-base;
+}
+.storageOptionsLayer-container .storageButtons-wrapper {
+  @apply mt-5 flex;
+}
+.storageOptionsLayer-container .storageButtons-wrapper .storageButton {
+  border: 1px solid var(--border-color);
+  @apply px-7 py-3 md:py-5 transition;
+}
+.storageOptionsLayer-container .storageButtons-wrapper .storageButton.selected {
+  border: 1px solid black;
+}
+.storageOptionsLayer-container .storageButtons-wrapper .storageButton .text {
+  @apply text-xs md:text-base;
+}/*# sourceMappingURL=StorageOptionsLayer.css.map */

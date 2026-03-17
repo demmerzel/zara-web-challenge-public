@@ -1,0 +1,35 @@
+@reference "tailwindcss";
+
+.phoneListItem-container {
+    border: 1px solid var(--border-color);
+    @apply relative flex flex-col overflow-hidden bg-white h-full;
+
+    .overlay {
+        @apply absolute inset-0 z-0 origin-bottom scale-y-0 bg-black transition-transform duration-500 ease-out group-hover:scale-y-100;
+    }
+
+    .image-container {
+        @apply relative flex items-center justify-center p-6;
+
+        .image {
+            @apply relative h-[220px] w-[180px];
+
+            img {
+                @apply object-contain object-center transition-transform duration-300 group-hover:scale-105;
+            }
+        }
+    }
+
+    .data {
+        @apply relative z-10 mt-auto p-4 transition-colors duration-300 group-hover:text-white;
+
+        .brand {
+            color: var(--text-color-light);
+            @apply text-xs uppercase tracking-wide group-hover:text-neutral-300;
+        }
+
+        .namePrice {
+            @apply flex flex-row justify-between text-sm uppercase;
+        }
+    }
+}

@@ -1,0 +1,5 @@
+@reference "tailwindcss";
+
+.price-container{
+    @apply flex flex-row gap-1;
+}

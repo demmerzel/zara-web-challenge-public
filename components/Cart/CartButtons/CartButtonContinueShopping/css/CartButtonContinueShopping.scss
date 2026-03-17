@@ -1,0 +1,9 @@
+@reference "tailwindcss";
+.button-continueShopping {
+    border: 1px solid gray;
+    color: black;
+    height: 50px;
+    text-transform: uppercase;
+    width: 100%;
+    @apply text-sm md:text-xs;
+}

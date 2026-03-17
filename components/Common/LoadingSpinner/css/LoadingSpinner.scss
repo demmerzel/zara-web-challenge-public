@@ -1,0 +1,14 @@
+@reference "tailwindcss";
+
+.loadingSpinner-container {
+    backdrop-filter: contrast(0.5);
+    @apply fixed inset-0 z-[2000] flex items-center justify-center pointer-events-auto;
+
+    .loadingSpinner-wrapper {
+        @apply flex flex-col items-center gap-3;
+
+        .loadingSpinner-icon {
+            @apply h-10 w-10 animate-spin rounded-full border-2 border-gray-300 border-t-black;
+        }
+    }
+}

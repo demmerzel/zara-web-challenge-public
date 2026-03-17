@@ -1,0 +1,15 @@
+@reference "tailwindcss";
+
+.backButton-container{
+    @apply sticky bg-white w-full z-1000 top-[80px] py-2;
+
+    .backButton{
+        @apply cursor-pointer text-sm transition-transform duration-300 flex flex-row items-center gap-2;
+        .backButton-image{
+            @apply relative h-[10px] w-[10px];
+        }
+        .backButton-text{
+            @apply text-sm;   
+        }
+    }
+}

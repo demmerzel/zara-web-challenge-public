@@ -1,0 +1,39 @@
+@reference "tailwindcss";
+
+.cart-container {
+    .totalItems {
+        @apply sticky top-[80px] z-[1000] w-full bg-white py-2 uppercase;
+    }
+
+    .list-wrapper {
+        @apply flex flex-col gap-8;
+    }
+
+    .buttons-wrapper {
+        @apply fixed bottom-0 left-0 right-0 py-5 bg-white w-full;
+
+        .desktopButtons-wrapper {
+            @apply grid grid-cols-[3fr_4fr_3fr] items-center gap-4;
+
+            .price-wrapper {
+                @apply flex flex-row gap-8 justify-end;
+            }
+        }
+
+        .phoneButtons-wrapper {
+            @apply flex flex-col gap-5;
+
+            .price-wrapper {
+                @apply flex flex-row justify-between;
+            }
+
+            .buttons-grid {
+                @apply grid grid-cols-2 justify-between gap-2 text-center;
+            }
+        }
+    }
+
+    .bottom-space {
+        @apply h-[135px];
+    }
+}

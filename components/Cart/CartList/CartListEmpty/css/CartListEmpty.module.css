@@ -1,0 +1,15 @@
+.cartListEmpty-container {
+  @apply mx-auto my-20 max-w-[900px] text-center;
+}
+
+.cartListEmpty-image {
+  @apply relative h-[20px] w-[20px] mx-auto;
+}
+
+.cartListEmpty-title {
+  @apply mt-4;
+}
+
+.cartListEmpty-description {
+  @apply mt-2 text-sm text-gray-600;
+}

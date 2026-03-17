@@ -1,0 +1,13 @@
+@reference "tailwindcss";
+.cartListItem-container {
+  @apply grid w-full grid-cols-[3fr_4fr] md:grid-cols-[200px_1fr] gap-8;
+}
+.cartListItem-container .cartListItem-image {
+  @apply relative w-full;
+}
+.cartListItem-container .cartListItem-dataContainer {
+  @apply flex flex-col justify-around gap-4 py-5 text-left text-sm uppercase;
+}
+.cartListItem-container .cartListItem-buttonsContainer {
+  @apply flex items-center gap-6;
+}/*# sourceMappingURL=CartListItem.css.map */

@@ -1,0 +1,10 @@
+@reference "tailwindcss";
+.colorOptionsLayer-container .title {
+  @apply uppercase text-xs md:text-base;
+}
+.colorOptionsLayer-container .colorButtons {
+  @apply mt-5 flex gap-4;
+}
+.colorOptionsLayer-container .colorLabel {
+  @apply relative mt-2 h-6 overflow-hidden text-xs md:text-base;
+}/*# sourceMappingURL=ColorOptionsLayer.css.map */

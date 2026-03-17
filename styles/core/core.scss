@@ -1,0 +1,55 @@
+@reference "tailwindcss";
+
+:root{
+    --background-color:white;
+    --text-color: black;
+    --text-color-light: #79736d;
+    --text-color-placeholder: #a1a1a1;
+    --border-color: #bfbfbf;
+}
+
+body {
+    font-family: Helvetica, Arial, sans-serif;
+    background: white; 
+    // font-weight: 100;
+}
+
+main{
+    @apply max-w-[1900px] mx-auto;
+}
+
+
+span.note {
+    color: lightgray;
+}
+
+img.note {
+    filter: opacity(0.3);
+}
+
+.note {
+    span {
+        color: lightgray;
+    }
+
+    img {
+        filter: opacity(0.3);
+    }
+}
+
+
+@media (max-width: 768px) {
+    .margenPrincipal {
+        padding-left: 16px;
+        padding-right: 16px; 
+    }
+}
+
+/* Desktop */
+@media (min-width: 769px) {
+    .margenPrincipal {
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+}
+

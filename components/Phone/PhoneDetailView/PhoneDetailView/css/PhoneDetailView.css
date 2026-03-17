@@ -1,0 +1,19 @@
+@reference "tailwindcss";
+.phoneDetailView-container {
+  @apply mx-auto flex w-full max-w-[1200px] flex-col pb-5;
+}
+.phoneDetailView-container .productGrid {
+  @apply mx-auto flex w-full flex-col justify-evenly gap-10 md:grid md:grid-cols-[3fr_2fr];
+}
+.phoneDetailView-container .productGrid .image {
+  @apply relative h-full w-full overflow-hidden min-h-[400px];
+}
+.phoneDetailView-container .productGrid .data-wrapper {
+  @apply flex flex-col gap-10;
+}
+.phoneDetailView-container .productGrid .data-wrapper .name {
+  @apply text-lg uppercase md:text-2xl;
+}
+.phoneDetailView-container .productGrid .data-wrapper .addButton {
+  @apply h-[50px] w-full border bg-black px-6 text-xs uppercase tracking-wider text-white transition disabled:cursor-not-allowed disabled:border-gray-200 disabled:bg-gray-100 disabled:text-gray-400 md:text-xs;
+}/*# sourceMappingURL=PhoneDetailView.css.map */

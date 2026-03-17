@@ -1,0 +1,64 @@
+.phoneImageLayer {
+  position: absolute;
+  inset: 0;
+}
+
+.phoneImageStatic,
+.colorLabelStatic {
+  opacity: 1;
+}
+
+.phoneImageFadeIn {
+  animation: phone-image-fade-in 450ms ease-in-out forwards;
+}
+
+.phoneImageFadeOut {
+  animation: phone-image-fade-out 450ms ease-in-out forwards;
+}
+
+.colorLabelLayer {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.colorLabelFadeIn {
+  animation: color-label-fade-in 250ms ease-in-out forwards;
+}
+
+.colorLabelFadeOut {
+  animation: color-label-fade-out 250ms ease-in-out forwards;
+}
+
+@keyframes phone-image-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes phone-image-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes color-label-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes color-label-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}/*# sourceMappingURL=animations.css.map */

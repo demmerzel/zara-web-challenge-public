@@ -1,0 +1,7 @@
+@reference "tailwindcss";
+
+.phonePage-wrapper{
+    .details-wrapper{
+        @apply flex mx-auto;
+    }
+}

@@ -1,0 +1,16 @@
+@reference "tailwindcss";
+.cartListEmpty-container {
+  @apply mx-auto my-20 max-w-[900px];
+}
+.cartListEmpty-container .cartListEmpty-image {
+  @apply relative h-[20px] w-[20px];
+  filter: opacity(0.3);
+}
+.cartListEmpty-container .cartListEmpty-title {
+  @apply mt-4;
+  color: lightgray;
+}
+.cartListEmpty-container .cartListEmpty-description {
+  @apply mt-2;
+  color: lightgray;
+}/*# sourceMappingURL=CartListEmpty.css.map */

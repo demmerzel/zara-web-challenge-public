@@ -1,0 +1,19 @@
+@reference "tailwindcss";
+
+.specificationsLayer-container {
+    @apply mt-20;
+
+    .title {
+        @apply text-xl mb-8 uppercase;
+    }
+
+    .specsCols {
+        @apply grid grid-cols-[150px_1fr] md:grid-cols-[250px_1fr] border-b py-4 gap-4;
+        .tag{
+            @apply font-medium uppercase text-xs md:text-xs;
+        }
+        .content{
+            @apply text-xs md:text-xs;
+        }
+    }
+}

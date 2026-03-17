@@ -1,0 +1,10 @@
+@reference "tailwindcss";
+.cartButtonDecreaseIncrease-container {
+  @apply flex items-center gap-3 text-base;
+}
+.cartButtonDecreaseIncrease-container button {
+  @apply px-2 py-1 text-gray-300 transition hover:text-black;
+}
+.cartButtonDecreaseIncrease-container span {
+  @apply min-w-[16px] text-center;
+}/*# sourceMappingURL=CartButtonDecreaseIncrease.css.map */

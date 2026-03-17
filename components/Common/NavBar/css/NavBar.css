@@ -1,0 +1,32 @@
+@reference "tailwindcss";
+.nav-container {
+  @apply py-[20px] md:py-[20px];
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+}
+.nav-container .nav-logo-brand {
+  position: relative;
+  height: 40px;
+  width: 80px;
+}
+.nav-container .nav-cart-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+.nav-container .nav-cart-container .nav-cart-logo {
+  position: relative;
+  height: 20px;
+  width: 20px;
+}
+.nav-container .nav-cart-container .nav-cart-quantity {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}/*# sourceMappingURL=NavBar.css.map */
